@@ -1,149 +1,5 @@
 [
  {
-  "strategy": "WICK_ABSORB",
-  "side": "BUY",
-  "price": 80624.0,
-  "qty": 0.478224,
-  "time": 1792909800000,
-  "note": "absorb 1.50x"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 80545.19,
-  "qty": 0.283445,
-  "time": 1792910100000,
-  "pnl": -81.59,
-  "note": "tide flipped"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 80631.01,
-  "qty": 0.68698,
-  "time": 1792912500000,
-  "note": "coil break"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "SELL",
-  "price": 80600.01,
-  "qty": 0.68698,
-  "time": 1792912800000,
-  "pnl": -132.11,
-  "note": "below coil low"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 80709.5,
-  "qty": 0.282303,
-  "time": 1792914000000,
-  "note": "taker-buy 58.2%"
- },
- {
-  "strategy": "WICK_ABSORB",
-  "side": "SELL",
-  "price": 80691.65,
-  "qty": 0.478224,
-  "time": 1792914600000,
-  "pnl": -44.83,
-  "note": "upper wicks dominate"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 80622.84,
-  "qty": 0.282303,
-  "time": 1792915800000,
-  "pnl": -70.03,
-  "note": "tide flipped"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 80270.91,
-  "qty": 0.282973,
-  "time": 1792921200000,
-  "note": "taker-buy 59.4%"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 80325.07,
-  "qty": 0.282973,
-  "time": 1792924800000,
-  "pnl": -30.14,
-  "note": "tide flipped"
- },
- {
-  "strategy": "CROWD_SURGE",
-  "side": "BUY",
-  "price": 80418.27,
-  "qty": 0.678299,
-  "time": 1792926000000,
-  "note": "crowd z=2.5"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 80447.61,
-  "qty": 0.281978,
-  "time": 1792926900000,
-  "note": "taker-buy 56.6%"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 80413.53,
-  "qty": 0.281978,
-  "time": 1792927500000,
-  "pnl": -54.99,
-  "note": "tide flipped"
- },
- {
-  "strategy": "CROWD_SURGE",
-  "side": "SELL",
-  "price": 80423.01,
-  "qty": 0.678299,
-  "time": 1792930800000,
-  "pnl": -105.94,
-  "note": "lost 20-MA"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 80454.0,
-  "qty": 0.281272,
-  "time": 1792932900000,
-  "note": "taker-buy 57.8%"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 80369.36,
-  "qty": 0.687575,
-  "time": 1792938900000,
-  "note": "coil break"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 80420.05,
-  "qty": 0.281272,
-  "time": 1792939200000,
-  "pnl": -54.82,
-  "note": "tide flipped"
- },
- {
-  "strategy": "WICK_ABSORB",
-  "side": "BUY",
-  "price": 80452.35,
-  "qty": 0.478687,
-  "time": 1792939500000,
-  "note": "absorb 1.64x"
- },
- {
   "strategy": "CROWD_SURGE",
   "side": "BUY",
   "price": 80554.01,
@@ -16998,5 +16854,149 @@
   "time": 1797072000000,
   "pnl": -139.22,
   "note": "lost 20-MA"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 47717.0,
+  "qty": 0.147741,
+  "time": 1797072900000,
+  "note": "taker-buy 60.4%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 47740.49,
+  "qty": 0.147741,
+  "time": 1797074400000,
+  "pnl": -10.64,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "SELL",
+  "price": 47865.30336,
+  "qty": 0.787485,
+  "time": 1797081600000,
+  "pnl": 224.03,
+  "note": "take-profit +0.8%"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "BUY",
+  "price": 48019.22,
+  "qty": 0.75674,
+  "time": 1797084900000,
+  "note": "crowd z=6.0"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 48144.65,
+  "qty": 0.146207,
+  "time": 1797085500000,
+  "note": "taker-buy 57.8%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 48108.91,
+  "qty": 0.146207,
+  "time": 1797086700000,
+  "pnl": -19.31,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "SELL",
+  "price": 48098.46,
+  "qty": 0.75674,
+  "time": 1797090900000,
+  "pnl": -12.81,
+  "note": "lost 20-MA"
+ },
+ {
+  "strategy": "WICK_ABSORB",
+  "side": "BUY",
+  "price": 48208.48,
+  "qty": 0.512873,
+  "time": 1797091500000,
+  "note": "absorb 1.58x"
+ },
+ {
+  "strategy": "WICK_ABSORB",
+  "side": "SELL",
+  "price": 47967.437600000005,
+  "qty": 0.512873,
+  "time": 1797093900000,
+  "pnl": -172.97,
+  "note": "stop-loss -0.5%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 47826.78,
+  "qty": 0.146776,
+  "time": 1797108300000,
+  "note": "taker-buy 66.9%"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "BUY",
+  "price": 47855.76,
+  "qty": 0.786067,
+  "time": 1797109200000,
+  "note": "coil break"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 47853.31,
+  "qty": 0.146776,
+  "time": 1797109800000,
+  "pnl": -10.16,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 47937.0,
+  "qty": 0.146227,
+  "time": 1797110700000,
+  "note": "taker-buy 56.7%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 48021.44,
+  "qty": 0.146227,
+  "time": 1797112800000,
+  "pnl": -1.69,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "SELL",
+  "price": 47616.4812,
+  "qty": 0.786067,
+  "time": 1797117000000,
+  "pnl": -263.17,
+  "note": "stop-loss -0.5%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 47757.25,
+  "qty": 0.146742,
+  "time": 1797122100000,
+  "note": "taker-buy 59.7%"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "BUY",
+  "price": 47885.56,
+  "qty": 0.780088,
+  "time": 1797126900000,
+  "note": "coil break"
  }
 ]
