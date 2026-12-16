@@ -7,37 +7,37 @@
   "sl_pct": 0.005,
   "fee": 0.001,
   "started": "2026-08-08T02:58:39.549501+00:00",
-  "last_run": "2026-12-15T22:10:22.492578+00:00",
-  "last_candle": 1797372300000,
-  "last_price": 45190.61
+  "last_run": "2026-12-16T09:49:12.343969+00:00",
+  "last_candle": 1797414000000,
+  "last_price": 43849.78
  },
  "strategies": {
   "TAKER_TIDE": {
-   "cash": 6426.862980594549,
+   "cash": 6400.3013609263435,
    "position": null,
-   "equity": 6426.86,
-   "trades": 1173,
-   "wins": 223
+   "equity": 6400.3,
+   "trades": 1178,
+   "wins": 225
   },
   "CROWD_SURGE": {
-   "cash": 34876.17705971618,
+   "cash": 34254.16563012476,
    "position": null,
-   "equity": 34876.18,
-   "trades": 496,
+   "equity": 34254.17,
+   "trades": 499,
    "wins": 102
   },
   "WICK_ABSORB": {
-   "cash": 23933.085638155466,
+   "cash": 23629.227843693665,
    "position": null,
-   "equity": 23933.09,
-   "trades": 712,
-   "wins": 174
+   "equity": 23629.23,
+   "trades": 715,
+   "wins": 175
   },
   "ENTROPY_DRIFT": {
-   "cash": 69869.7335230177,
+   "cash": 69381.41360607666,
    "position": null,
-   "equity": 69869.73,
-   "trades": 145,
+   "equity": 69381.41,
+   "trades": 146,
    "wins": 29
   },
   "RANGE_COIL": {
