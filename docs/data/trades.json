@@ -1,13 +1,5 @@
 [
  {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 78706.01,
-  "qty": 0.662461,
-  "time": 1793589600000,
-  "note": "coil break"
- },
- {
   "strategy": "TAKER_TIDE",
   "side": "SELL",
   "price": 78730.42464,
@@ -16999,5 +16991,13 @@
   "time": 1797694200000,
   "pnl": 224.8,
   "note": "take-profit +0.8%"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "BUY",
+  "price": 46829.17,
+  "qty": 0.806059,
+  "time": 1797705600000,
+  "note": "coil break"
  }
 ]
