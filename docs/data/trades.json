@@ -1,56 +1,5 @@
 [
  {
-  "strategy": "RANGE_COIL",
-  "side": "SELL",
-  "price": 78279.93,
-  "qty": 0.669406,
-  "time": 1793577900000,
-  "pnl": -222.14,
-  "note": "below coil low"
- },
- {
-  "strategy": "CROWD_SURGE",
-  "side": "SELL",
-  "price": 78055.42,
-  "qty": 0.668741,
-  "time": 1793578500000,
-  "pnl": -25.41,
-  "note": "lost 20-MA"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 78105.58,
-  "qty": 0.263017,
-  "time": 1793580600000,
-  "note": "taker-buy 57.4%"
- },
- {
-  "strategy": "CROWD_SURGE",
-  "side": "BUY",
-  "price": 78581.11,
-  "qty": 0.66294,
-  "time": 1793582400000,
-  "note": "crowd z=2.2"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 78532.4,
-  "qty": 0.66592,
-  "time": 1793586300000,
-  "note": "coil break"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "SELL",
-  "price": 78454.0,
-  "qty": 0.66592,
-  "time": 1793586600000,
-  "pnl": -156.8,
-  "note": "below coil low"
- },
- {
   "strategy": "CROWD_SURGE",
   "side": "SELL",
   "price": 78458.69,
@@ -16999,5 +16948,55 @@
   "time": 1797660900000,
   "pnl": -158.01,
   "note": "lost 20-MA"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 47137.34,
+  "qty": 0.134199,
+  "time": 1797664800000,
+  "note": "taker-buy 57.9%"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "BUY",
+  "price": 47204.9,
+  "qty": 0.698835,
+  "time": 1797665700000,
+  "note": "crowd z=3.2"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "SELL",
+  "price": 47176.07,
+  "qty": 0.698835,
+  "time": 1797669000000,
+  "pnl": -86.14,
+  "note": "lost 20-MA"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 47126.11,
+  "qty": 0.134199,
+  "time": 1797669300000,
+  "pnl": -14.16,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "BUY",
+  "price": 47039.67,
+  "qty": 0.797678,
+  "time": 1797676800000,
+  "note": "coil break"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 47169.41,
+  "qty": 0.133807,
+  "time": 1797677700000,
+  "note": "taker-buy 61.1%"
  }
 ]
