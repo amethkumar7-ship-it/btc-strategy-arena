@@ -1,107 +1,5 @@
 [
  {
-  "strategy": "WICK_ABSORB",
-  "side": "BUY",
-  "price": 77954.01,
-  "qty": 0.466872,
-  "time": 1793569200000,
-  "note": "absorb 1.75x"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 77954.01,
-  "qty": 0.67549,
-  "time": 1793569200000,
-  "note": "coil break"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "SELL",
-  "price": 77904.0,
-  "qty": 0.67549,
-  "time": 1793569800000,
-  "pnl": -139.11,
-  "note": "below coil low"
- },
- {
-  "strategy": "WICK_ABSORB",
-  "side": "SELL",
-  "price": 77879.89,
-  "qty": 0.466872,
-  "time": 1793570400000,
-  "pnl": -107.4,
-  "note": "upper wicks dominate"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 77860.09,
-  "qty": 0.262802,
-  "time": 1793570700000,
-  "pnl": -45.66,
-  "note": "tide flipped"
- },
- {
-  "strategy": "ENTROPY_DRIFT",
-  "side": "SELL",
-  "price": 77684.1,
-  "qty": 1.025232,
-  "time": 1793571600000,
-  "pnl": -411.2,
-  "note": "entropy rose"
- },
- {
-  "strategy": "WICK_ABSORB",
-  "side": "BUY",
-  "price": 77817.98,
-  "qty": 0.466309,
-  "time": 1793572800000,
-  "note": "absorb 2.67x"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 77870.85,
-  "qty": 0.26224,
-  "time": 1793573400000,
-  "note": "taker-buy 60.6%"
- },
- {
-  "strategy": "CROWD_SURGE",
-  "side": "BUY",
-  "price": 77937.35,
-  "qty": 0.668741,
-  "time": 1793574000000,
-  "note": "crowd z=11.9"
- },
- {
-  "strategy": "WICK_ABSORB",
-  "side": "SELL",
-  "price": 78071.89,
-  "qty": 0.466309,
-  "time": 1793575200000,
-  "pnl": 45.67,
-  "note": "upper wicks dominate"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 78493.8168,
-  "qty": 0.26224,
-  "time": 1793577600000,
-  "pnl": 122.34,
-  "note": "take-profit +0.8%"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 78454.97,
-  "qty": 0.669406,
-  "time": 1793577600000,
-  "note": "coil break"
- },
- {
   "strategy": "RANGE_COIL",
   "side": "SELL",
   "price": 78279.93,
@@ -16998,5 +16896,108 @@
   "qty": 0.136379,
   "time": 1797640500000,
   "note": "taker-buy 63.4%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 46556.30448,
+  "qty": 0.136379,
+  "time": 1797643500000,
+  "pnl": 37.74,
+  "note": "take-profit +0.8%"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "SELL",
+  "price": 46643.7888,
+  "qty": 0.717061,
+  "time": 1797643500000,
+  "pnl": 198.79,
+  "note": "take-profit +0.8%"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "BUY",
+  "price": 47048.35,
+  "qty": 0.709474,
+  "time": 1797644100000,
+  "note": "crowd z=4.9"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "SELL",
+  "price": 46813.10825,
+  "qty": 0.709474,
+  "time": 1797648300000,
+  "pnl": -233.52,
+  "note": "stop-loss -0.5%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 46890.24,
+  "qty": 0.135138,
+  "time": 1797650700000,
+  "note": "taker-buy 56.1%"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "BUY",
+  "price": 47007.15,
+  "qty": 0.801711,
+  "time": 1797652800000,
+  "note": "coil break"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "SELL",
+  "price": 46896.77,
+  "qty": 0.801711,
+  "time": 1797655800000,
+  "pnl": -163.81,
+  "note": "below coil low"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 46901.55,
+  "qty": 0.135138,
+  "time": 1797656400000,
+  "pnl": -11.15,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 46987.34,
+  "qty": 0.134621,
+  "time": 1797657600000,
+  "note": "taker-buy 58.5%"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "BUY",
+  "price": 47100.28,
+  "qty": 0.703739,
+  "time": 1797659100000,
+  "note": "crowd z=3.0"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 47083.51,
+  "qty": 0.134621,
+  "time": 1797660000000,
+  "pnl": 0.28,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "SELL",
+  "price": 46969.87,
+  "qty": 0.703739,
+  "time": 1797660900000,
+  "pnl": -158.01,
+  "note": "lost 20-MA"
  }
 ]
