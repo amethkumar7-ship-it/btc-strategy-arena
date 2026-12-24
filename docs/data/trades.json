@@ -1,108 +1,6 @@
 [
  {
   "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 75736.0,
-  "qty": 0.231362,
-  "time": 1794083400000,
-  "pnl": -51.09,
-  "note": "tide flipped"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 75618.58,
-  "qty": 0.231258,
-  "time": 1794086400000,
-  "note": "taker-buy 56.2%"
- },
- {
-  "strategy": "CROWD_SURGE",
-  "side": "BUY",
-  "price": 75702.0,
-  "qty": 0.664707,
-  "time": 1794087600000,
-  "note": "crowd z=2.1"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 75713.03,
-  "qty": 0.645753,
-  "time": 1794088200000,
-  "note": "coil break"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 75732.99,
-  "qty": 0.231258,
-  "time": 1794089400000,
-  "pnl": -8.56,
-  "note": "tide flipped"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 75810.01,
-  "qty": 0.230561,
-  "time": 1794090000000,
-  "note": "taker-buy 57.1%"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 75724.0,
-  "qty": 0.230561,
-  "time": 1794090300000,
-  "pnl": -54.79,
-  "note": "tide flipped"
- },
- {
-  "strategy": "WICK_ABSORB",
-  "side": "SELL",
-  "price": 75784.62,
-  "qty": 0.435911,
-  "time": 1794090900000,
-  "pnl": -75.08,
-  "note": "upper wicks dominate"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 75797.23,
-  "qty": 0.229878,
-  "time": 1794091200000,
-  "note": "taker-buy 64.3%"
- },
- {
-  "strategy": "CROWD_SURGE",
-  "side": "SELL",
-  "price": 75740.39,
-  "qty": 0.664707,
-  "time": 1794092400000,
-  "pnl": -75.2,
-  "note": "lost 20-MA"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 75822.95,
-  "qty": 0.229878,
-  "time": 1794096000000,
-  "pnl": -28.96,
-  "note": "tide flipped"
- },
- {
-  "strategy": "WICK_ABSORB",
-  "side": "BUY",
-  "price": 75798.85,
-  "qty": 0.434958,
-  "time": 1794099300000,
-  "note": "absorb 2.04x"
- },
- {
-  "strategy": "TAKER_TIDE",
   "side": "BUY",
   "price": 75791.99,
   "qty": 0.229512,
@@ -16998,6 +16896,108 @@
   "qty": 0.66322,
   "time": 1798118400000,
   "pnl": -226.07,
+  "note": "stop-loss -0.5%"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "BUY",
+  "price": 48787.94,
+  "qty": 0.65772,
+  "time": 1798123500000,
+  "note": "crowd z=2.4"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 49274.7,
+  "qty": 0.122731,
+  "time": 1798124400000,
+  "note": "taker-buy 56.6%"
+ },
+ {
+  "strategy": "CROWD_SURGE",
+  "side": "SELL",
+  "price": 49178.24352,
+  "qty": 0.65772,
+  "time": 1798124400000,
+  "pnl": 192.24,
+  "note": "take-profit +0.8%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 49668.8976,
+  "qty": 0.122731,
+  "time": 1798125000000,
+  "pnl": 36.23,
+  "note": "take-profit +0.8%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 49251.58,
+  "qty": 0.123523,
+  "time": 1798125300000,
+  "note": "taker-buy 57.6%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 49327.44,
+  "qty": 0.123523,
+  "time": 1798126800000,
+  "pnl": -2.81,
+  "note": "tide flipped"
+ },
+ {
+  "strategy": "WICK_ABSORB",
+  "side": "BUY",
+  "price": 49737.64,
+  "qty": 0.442645,
+  "time": 1798128600000,
+  "note": "absorb 1.74x"
+ },
+ {
+  "strategy": "ENTROPY_DRIFT",
+  "side": "BUY",
+  "price": 49763.32,
+  "qty": 1.415267,
+  "time": 1798129800000,
+  "note": "H=0.87 bits"
+ },
+ {
+  "strategy": "WICK_ABSORB",
+  "side": "SELL",
+  "price": 49830.0,
+  "qty": 0.442645,
+  "time": 1798130700000,
+  "pnl": -3.21,
+  "note": "upper wicks dominate"
+ },
+ {
+  "strategy": "ENTROPY_DRIFT",
+  "side": "SELL",
+  "price": 49793.51,
+  "qty": 1.415267,
+  "time": 1798131300000,
+  "pnl": -98.24,
+  "note": "entropy rose"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 48492.33,
+  "qty": 0.125399,
+  "time": 1798140900000,
+  "note": "taker-buy 61.7%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 48249.868350000004,
+  "qty": 0.125399,
+  "time": 1798142400000,
+  "pnl": -42.54,
   "note": "stop-loss -0.5%"
  }
 ]
