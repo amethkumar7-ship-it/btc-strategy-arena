@@ -2,57 +2,6 @@
  {
   "strategy": "TAKER_TIDE",
   "side": "BUY",
-  "price": 74565.31,
-  "qty": 0.22664,
-  "time": 1794204000000,
-  "note": "taker-buy 62.0%"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 74192.48345,
-  "qty": 0.22664,
-  "time": 1794206100000,
-  "pnl": -118.23,
-  "note": "stop-loss -0.5%"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
-  "price": 74109.18,
-  "qty": 0.226442,
-  "time": 1794212100000,
-  "note": "taker-buy 61.4%"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "SELL",
-  "price": 74702.05343999999,
-  "qty": 0.226442,
-  "time": 1794214800000,
-  "pnl": 100.54,
-  "note": "take-profit +0.8%"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "BUY",
-  "price": 74652.97,
-  "qty": 0.641611,
-  "time": 1794214800000,
-  "note": "coil break"
- },
- {
-  "strategy": "RANGE_COIL",
-  "side": "SELL",
-  "price": 74440.0,
-  "qty": 0.641611,
-  "time": 1794215400000,
-  "pnl": -232.35,
-  "note": "below coil low"
- },
- {
-  "strategy": "TAKER_TIDE",
-  "side": "BUY",
   "price": 74426.0,
   "qty": 0.226827,
   "time": 1794215700000,
@@ -16998,5 +16947,55 @@
   "time": 1798196400000,
   "pnl": -486.46,
   "note": "stop-loss -0.5%"
+ },
+ {
+  "strategy": "WICK_ABSORB",
+  "side": "BUY",
+  "price": 49810.2,
+  "qty": 0.443927,
+  "time": 1798206300000,
+  "note": "absorb 1.75x"
+ },
+ {
+  "strategy": "WICK_ABSORB",
+  "side": "SELL",
+  "price": 49561.149,
+  "qty": 0.443927,
+  "time": 1798208400000,
+  "pnl": -154.7,
+  "note": "stop-loss -0.5%"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "BUY",
+  "price": 49304.28,
+  "qty": 0.122759,
+  "time": 1798212900000,
+  "note": "taker-buy 56.5%"
+ },
+ {
+  "strategy": "WICK_ABSORB",
+  "side": "BUY",
+  "price": 49341.43,
+  "qty": 0.445012,
+  "time": 1798213800000,
+  "note": "absorb 1.56x"
+ },
+ {
+  "strategy": "RANGE_COIL",
+  "side": "BUY",
+  "price": 49463.01,
+  "qty": 0.762486,
+  "time": 1798214100000,
+  "note": "coil break"
+ },
+ {
+  "strategy": "TAKER_TIDE",
+  "side": "SELL",
+  "price": 49416.36,
+  "qty": 0.122759,
+  "time": 1798215600000,
+  "pnl": 1.63,
+  "note": "tide flipped"
  }
 ]
