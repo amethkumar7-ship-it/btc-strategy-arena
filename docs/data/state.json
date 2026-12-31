@@ -7,46 +7,46 @@
   "sl_pct": 0.005,
   "fee": 0.001,
   "started": "2026-08-08T02:58:39.549501+00:00",
-  "last_run": "2026-12-31T10:41:17.926592+00:00",
-  "last_candle": 1798713300000,
-  "last_price": 50971.54
+  "last_run": "2026-12-31T18:11:54.296615+00:00",
+  "last_candle": 1798740300000,
+  "last_price": 49153.18
  },
  "strategies": {
   "TAKER_TIDE": {
    "cash": 0.0,
    "position": {
-    "qty": 0.10744248734078922,
-    "entry": 50938.55,
-    "entry_t": 1798710600000,
-    "fee_in": 5.4784429564896495,
+    "qty": 0.11107093476622953,
+    "entry": 49175.94,
+    "entry_t": 1798737300000,
+    "fee_in": 5.467485108916934,
     "meta": {
-     "note": "taker-buy 61.3%"
+     "note": "taker-buy 57.6%"
     }
    },
-   "equity": 5476.51,
-   "trades": 1332,
+   "equity": 5459.49,
+   "trades": 1333,
    "wins": 283
   },
   "CROWD_SURGE": {
-   "cash": 30593.78186822003,
+   "cash": 30349.793814032895,
    "position": null,
-   "equity": 30593.78,
-   "trades": 560,
+   "equity": 30349.79,
+   "trades": 562,
    "wins": 121
   },
   "WICK_ABSORB": {
    "cash": 0.0,
    "position": {
-    "qty": 0.4084831826412896,
-    "entry": 50916.48,
-    "entry_t": 1798711500000,
-    "fee_in": 20.819345144436003,
+    "qty": 0.42207408994576656,
+    "entry": 49249.19,
+    "entry_t": 1798737600000,
+    "fee_in": 20.807614664480628,
     "meta": {
-     "note": "absorb 1.76x"
+     "note": "absorb 1.99x"
     }
    },
-   "equity": 20821.02,
-   "trades": 778,
+   "equity": 20746.28,
+   "trades": 779,
    "wins": 197
   },
   "ENTROPY_DRIFT": {
@@ -57,10 +57,10 @@
    "wins": 39
   },
   "RANGE_COIL": {
-   "cash": 36605.294565170276,
+   "cash": 36403.99326405336,
    "position": null,
-   "equity": 36605.29,
-   "trades": 458,
+   "equity": 36403.99,
+   "trades": 459,
    "wins": 92
   }
  }
