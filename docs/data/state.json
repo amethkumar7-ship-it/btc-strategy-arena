@@ -7,16 +7,24 @@
   "sl_pct": 0.005,
   "fee": 0.001,
   "started": "2026-08-08T02:58:39.549501+00:00",
-  "last_run": "2027-01-01T12:12:05.840402+00:00",
-  "last_candle": 1798805100000,
-  "last_price": 49513.32
+  "last_run": "2027-01-01T19:49:44.227644+00:00",
+  "last_candle": 1798832400000,
+  "last_price": 49136.51
  },
  "strategies": {
   "TAKER_TIDE": {
-   "cash": 5400.587403275905,
-   "position": null,
-   "equity": 5400.59,
-   "trades": 1340,
+   "cash": 0.0,
+   "position": {
+    "qty": 0.10905748679980223,
+    "entry": 49099.96,
+    "entry_t": 1798831200000,
+    "fee_in": 5.360078317888707,
+    "meta": {
+     "note": "taker-buy 58.1%"
+    }
+   },
+   "equity": 5358.7,
+   "trades": 1342,
    "wins": 285
   },
   "CROWD_SURGE": {
@@ -41,10 +49,10 @@
    "wins": 39
   },
   "RANGE_COIL": {
-   "cash": 36337.69653860976,
+   "cash": 36191.00756713554,
    "position": null,
-   "equity": 36337.7,
-   "trades": 462,
+   "equity": 36191.01,
+   "trades": 463,
    "wins": 93
   }
  }
